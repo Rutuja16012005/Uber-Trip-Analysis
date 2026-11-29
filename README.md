@@ -4,3 +4,5 @@
 
 ![Dashboard](dashboard.png)
 
+![Time Analysis](time.png)
+
