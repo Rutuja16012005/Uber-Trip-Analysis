@@ -2,7 +2,7 @@
 
 
 
-![Dashboard](dashboard.png)
+![Overview](overview.png)
 
 ![Time Analysis](time.png)
 
