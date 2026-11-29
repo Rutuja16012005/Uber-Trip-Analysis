@@ -6,3 +6,5 @@
 
 ![Time Analysis](time.png)
 
+![Details Analysis](details.png)
+
